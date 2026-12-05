@@ -28,6 +28,7 @@ repositories {
 		name = 'Ladysnake Mods'
 		url = 'https://maven.ladysnake.org/releases'
 	}
+	//cloth config
 	maven { url "https://maven.shedaniel.me/" }
 	//Meal API
 	maven { url "https://api.modrinth.com/maven" }

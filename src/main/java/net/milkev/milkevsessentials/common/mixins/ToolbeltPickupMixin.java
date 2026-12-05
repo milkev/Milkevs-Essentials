@@ -67,7 +67,7 @@ public abstract class ToolbeltPickupMixin {
                 if(inventory.containsAny(check)) {
                     for (int i = 0; i < inventory.getHeldStacks().size(); i++) {
                         ItemStack stackToolbelt = inventory.getStack(i);
-                        if(stackToolbelt.getItem().equals(itemStack.getItem()) && stackToolbelt.getCount() < stackToolbelt.getMaxCount()) {
+                        if(ItemStack.areItemsAndComponentsEqual(stackToolbelt, itemStack) && stackToolbelt.getCount() < stackToolbelt.getMaxCount()) {
                             if(stackToolbelt.getCount() + itemStack.getCount() <= stackToolbelt.getMaxCount()) {
                                 stackToolbelt.increment(itemStack.getCount());
                                 itemStack.decrement(itemStack.getCount());
